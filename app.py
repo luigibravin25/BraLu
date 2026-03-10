@@ -64,15 +64,3 @@ class Giocobot:
             time.sleep(1)  # aspetta 1 secondo prima del prossimo ping
 
 Giocobot()  # crea il bot e lo avvia
-
-
-
-
-
-
-
-
-
-
-
-
